@@ -1,0 +1,16 @@
+# Write a lambda function using reduce() which accepts a list of Numbers and returns the product of all elements
+ 
+from functools import reduce
+
+Multiplication = lambda A, B: A * B
+
+def main():
+    Data = [1, 2, 3, 4, 5]
+
+    print("Input Data:", Data)
+
+    RData = reduce(Multiplication, Data)
+    print("Product of All Elements:", RData)
+
+if __name__ == "__main__":
+    main()
